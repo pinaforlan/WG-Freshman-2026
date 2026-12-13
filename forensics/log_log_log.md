@@ -11,10 +11,10 @@
 - A Python compiler if necessary
 
 ## How to do it
-- Begin the challenge's included instance and get audit.log.
+- Begin the challenge's included instance and **get audit.log**.
 <img width="1292" height="136" alt="Screenshot 2026-12-13 215333" src="https://github.com/user-attachments/assets/b108d255-6695-4136-82d4-7f2bdb355226" />
 
-- Using the included IP and port from said instance, run netcat on your Linux shell.
+- Using the included IP and port from said instance, **run netcat** on your Linux shell.
 - If things somehow go your way, a Q&A session will follow. Open audit.log and follow what the questions tell you.
 <img width="1485" height="766" alt="Screenshot 2026-12-13 223050" src="https://github.com/user-attachments/assets/e2fbff08-acc5-4f93-b2c4-1a8adca05a4b" />
 
