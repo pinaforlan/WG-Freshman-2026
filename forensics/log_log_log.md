@@ -10,7 +10,7 @@
 - Mastery of the Find function on your notepad
 - A Python compiler if necessary
 
-## How to do it
+## Solution
 - Begin the challenge's included instance and **get audit.log**.
 <img width="1292" height="136" alt="Screenshot 2026-12-13 215333" src="https://github.com/user-attachments/assets/b108d255-6695-4136-82d4-7f2bdb355226" />
 
