@@ -18,31 +18,31 @@
 - If things somehow go your way, a Q&A session will follow. Open audit.log and follow what the questions tell you.
 <img width="1485" height="766" alt="Screenshot 2026-12-13 223050" src="https://github.com/user-attachments/assets/e2fbff08-acc5-4f93-b2c4-1a8adca05a4b" />
 
-**Question 1: What was the source IP address of the successful SSH login?**
+- **Question 1: What was the source IP address of the successful SSH login?**
 
 (Answer: **10.81.3.1** - find **"user_login"**, then look for whichever has **"res_success"**; I discovered that line **262** fits both criteria)
 <img width="1390" height="596" alt="Screenshot 2026-12-13 223513" src="https://github.com/user-attachments/assets/3f5c1c90-badc-4fbd-935b-b56fe371d43e" />
 
-**Question 2: Which user account successfully logged in via SSH?**
+- **Question 2: Which user account successfully logged in via SSH?**
 
 (Answer: **ubuntu** - also at line **262**)
 
-**Question 3: What full URL was passed to the wget command?**
+- **Question 3: What full URL was passed to the wget command?**
 
 (Answer: **http://172.22.85.56:8000/r4ns0m.py** - find either **"wget", "http" or ".py"**, the URL is at line **331**)
 <img width="1397" height="597" alt="Screenshot 2026-12-13 223613" src="https://github.com/user-attachments/assets/52d811c2-9554-402f-9ab2-04bcb8b85be2" />
 
-**Question 4: A malicious Python script was executed. What was the PID of the process that ran it?**
+- **Question 4: A malicious Python script was executed. What was the PID of the process that ran it?**
 
 (Answer: **6192** - find **".py"** again, then look for an **EXECVE** with this query; the PID lies within the **syscall** before it at line **348**)
 <img width="1395" height="597" alt="Screenshot 2026-12-13 223645" src="https://github.com/user-attachments/assets/5285265c-d138-435e-beaa-178a894b7051" />
 
-**Question 5: A file on the Desktop was renamed. What were its original and new filenames? (Format: abc.txt,bcd.txt)**
+- **Question 5: A file on the Desktop was renamed. What were its original and new filenames? (Format: abc.txt,bcd.txt)**
 
 (Answer: **baitapvenha.txt,baitapvenha.txt.locked** - find **".txt"**; these two files are at lines **358 and 359**)
 <img width="1392" height="590" alt="Screenshot 2026-12-13 224644" src="https://github.com/user-attachments/assets/e92e680f-01f5-44bc-be45-c69cfdb7b98b" />
 
-**Question 6: The Python process created another file on the Desktop. What was its filename?**
+- **Question 6: The Python process created another file on the Desktop. What was its filename?**
 
 (Answer: **duahettienday.txt** - find **".txt"** again or just scroll down for a bit; it's at line **364**)
 <img width="1393" height="597" alt="Screenshot 2026-12-13 224924" src="https://github.com/user-attachments/assets/584ba9dd-d03c-4cfb-8da1-835e441f53b2" />
