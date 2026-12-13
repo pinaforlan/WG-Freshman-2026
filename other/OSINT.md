@@ -24,7 +24,10 @@ Lots of geographic, linguistic, pop-culture and recent event knowledge in additi
 **Approximate location:**
 <img width="1386" height="870" alt="Screenshot 2026-12-14 014309" src="https://github.com/user-attachments/assets/59ca6ca2-ccd0-4d89-a6c4-22900c14c0d8" />
 
-**Flag**: **W1{121.49,31.24}**.
+**Flag**:
+```
+W1{121.49,31.24}
+```
 
 ## Bus Stops 1 and 2
 **Problem**: Đây là trạm xe buýt nào? Format flag: W1{[a-z0-9_]+}
@@ -48,7 +51,14 @@ Lots of geographic, linguistic, pop-culture and recent event knowledge in additi
 **Location**: Right here, opposite Gigamall.
 <img width="1392" height="862" alt="Screenshot 2026-12-14 020903" src="https://github.com/user-attachments/assets/09a57e5e-41bb-4719-a8cb-76eacb3d5743" />
 
-**Flags**: **W1{cuoi_cong_vien_gia_dinh}** and **W1{duong_so_20}**.
+**Flags**:
+```
+W1{cuoi_cong_vien_gia_dinh}
+```
+
+```
+W1{duong_so_20}
+```
 
 ## Shu Bean challenges
 - If you follow the **UIT InSecLab Facebook page** close enough, you'll find that the **NSS-SocialSec 2026** conference in Hangzhou, China featured many among our highest echelons...
@@ -77,4 +87,11 @@ Flag format: W1{conferencename_city_holdingplace}, ex: W1{ieeerivf2026_hanoi_vin
 - Qingshan Lake: <img width="1917" height="766" alt="Screenshot 2026-12-14 024617" src="https://github.com/user-attachments/assets/b4e83630-6c97-4912-8b55-cf3ab787c183" />
 - The hotel: <img width="1917" height="867" alt="Screenshot 2026-12-14 024802" src="https://github.com/user-attachments/assets/116431e1-2623-4796-8685-794d4866847a" />
 
-**Flags**: **W1{hangzhou_qingshan_lake}** and **W1{nsssocialsec2026_hangzhou_new_century_grand_hotel}**.
+**Flags**:
+```
+W1{hangzhou_qingshan_lake}
+```
+
+```
+W1{nsssocialsec2026_hangzhou_new_century_grand_hotel}
+```
