@@ -1,3 +1,2 @@
 # WG-Freshman-2026
-writeups for WannaGame Freshman 2026 (by sb who barely knows how to make them).
-here, you can find what I've accomplished at this event, if any at all.
+here, you can find writeups for whatever I did at WannaGame Freshman 2026, if any at all, plus a few missed opportunities.
