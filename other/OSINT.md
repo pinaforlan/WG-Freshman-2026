@@ -1,4 +1,4 @@
-<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/99587b34-8c4f-45f4-82a2-f198923872f3" /><img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/5dc95e88-e918-4a05-b64c-43226ac8defc" /><img width="1917" height="766" alt="image" src="https://github.com/user-attachments/assets/287e0dc5-e798-46df-947e-0e4c5dea5e9c" /><img width="1118" height="606" alt="image" src="https://github.com/user-attachments/assets/04e97b4c-deae-416f-91c1-fde71b9636ed" /># OSINT challenges
+# OSINT challenges
 I've been an OSINT expert since 6th grade (no joke) and managed to solve all 5 given challenges for the boys at UIT48.
 
 ## Requirements
