@@ -74,7 +74,7 @@ Flag format: W1{conferencename_city_holdingplace}, ex: W1{ieeerivf2026_hanoi_vin
 - I tried so many different combinations and had a generational crashout in the process before finally getting it all right.
 
 **Location**:
-- Qingshan Lake: <img width="1917" height="766" alt="Screenshot 2026-12-14 024617" src="https://github.com/user-attachments/assets/8fd7cdfb-f063-40fa-9802-9ef8100c3178" />
-- The hotel: <img width="1917" height="766" alt="Screenshot 2026-12-14 024617" src="https://github.com/user-attachments/assets/ede19d9e-6984-4ad2-9a5e-44c42965da3a" />
+- Qingshan Lake: <img width="1917" height="766" alt="Screenshot 2026-12-14 024617" src="https://github.com/user-attachments/assets/b4e83630-6c97-4912-8b55-cf3ab787c183" />
+- The hotel: <img width="1917" height="867" alt="Screenshot 2026-12-14 024802" src="https://github.com/user-attachments/assets/116431e1-2623-4796-8685-794d4866847a" />
 
 **Flags**: **W1{hangzhou_qingshan_lake}** and **W1{nsssocialsec2026_hangzhou_new_century_grand_hotel}**.
