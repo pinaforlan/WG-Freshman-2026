@@ -14,7 +14,6 @@
 <img width="510" height="122" alt="Screenshot 2026-12-13 194825" src="https://github.com/user-attachments/assets/d4bb2703-12b9-45c8-b5cc-d5a9dd2dea1b" />
 <img width="1056" height="247" alt="Screenshot 2026-12-13 194724" src="https://github.com/user-attachments/assets/00073d28-9c0d-4e05-91e3-fffbcc07af92" />
 
-- **Sort through the protocols** first before looking through whatever packets are inside.
 - Looks like there's an anomaly in packet **384**, in this case **a PNG titled "Secret"**!
 <img width="1917" height="710" alt="Screenshot 2026-12-13 195616" src="https://github.com/user-attachments/assets/3d23477e-7797-443f-be3d-23914b57f205" />
 
@@ -46,5 +45,6 @@ W1{C0ngr4tulat10n!!_Y0U_FouNd_our_FL4g}
 ```
 
 ## Notes
+- For best results, sort through the protocols first before looking through whatever packets are inside.
 - Don't edit Secret.png's IHDR section from your notepad. I tried and the aforementioned error was still there.
 - Whatever you think are uppercase Os are actually zeroes.
