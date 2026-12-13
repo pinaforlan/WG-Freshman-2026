@@ -21,10 +21,10 @@
 - Get to **File**, then **Export Objects** and select the packet's corresponding **protocol (HTTP)**.
 <img width="576" height="751" alt="Screenshot 2026-12-13 195721" src="https://github.com/user-attachments/assets/f0dad9fb-3b61-4f45-8014-43b8476498a5" />
 
-- A so-called **object list** will pop up - select and save Secret.png from there.
+- A so-called **object list** will pop up - **select and save** Secret.png from there.
 <img width="941" height="691" alt="Screenshot 2026-12-13 200121" src="https://github.com/user-attachments/assets/6f006b74-8e03-43e3-9aa5-c914bbae90f5" />
 
-- Opening it gives you such an error. Hence, run the PNG through your hex editor (I use HxD).
+- Opening it gives you such an error. Hence, **run the PNG through your hex editor** (I use HxD).
 <img width="612" height="318" alt="Screenshot 2026-12-13 200150" src="https://github.com/user-attachments/assets/43255713-44fb-4234-b7c9-b810601b3084" />
 <img width="885" height="410" alt="Screenshot 2026-12-13 200300" src="https://github.com/user-attachments/assets/1f840d98-8de1-4715-998d-c792d36c35fa" />
 
@@ -32,7 +32,7 @@
 <img width="775" height="676" alt="Screenshot 2026-12-13 200523" src="https://github.com/user-attachments/assets/375131ad-af27-438e-8082-23c4405f8a45" />
 <img width="775" height="667" alt="Screenshot 2026-12-13 200512" src="https://github.com/user-attachments/assets/c1fcf48d-b777-4123-8777-bda202823baf" />
 
-- Find any working PNG you have, copy its IHDR's hex values and paste them onto Secret.png.
+- **Find any working PNG** you have, **copy its IHDR's hex values and paste** them onto Secret.png.
 <img width="1421" height="667" alt="Screenshot 2026-12-13 200820" src="https://github.com/user-attachments/assets/39ec1b4c-c559-495f-bda8-f2235d29ced8" />
 
 - The new bytes will turn red. After saving it, boom, there's your flag!
